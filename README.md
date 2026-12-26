@@ -8,19 +8,31 @@ API:et kontrollerar att informationen som skickas in är korrekt och sparar den 
 
 ## Installation
 
-Skapa en virtuell miljö:
+### Steg 1 – Skapa en virtuell miljö
+
+Öppna projektmappen och skriv följande i terminalen:
 
 ```powershell
 python -m venv .venv
 ```
 
-Aktivera den virtuella miljön:
+### Steg 2 – Aktivera den virtuella miljön
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
 ```
 
-Installera de paket som behövs:
+### Steg 3 – Installera FastAPI och Uvicorn
+
+FastAPI används för att skapa API:et och Uvicorn används för att starta och köra API-servern.
+
+Installera FastAPI och Uvicorn manuellt:
+
+```powershell
+python -m pip install fastapi uvicorn
+```
+
+Alternativt kan alla paket som behövs för projektet, inklusive FastAPI, Uvicorn och Pydantic, installeras direkt från `requirements.txt`:
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -56,6 +68,7 @@ Hämtar den senaste giltiga temperaturmätningen.
 - **requirements.txt** – Här finns de paket som behövs för att köra programmet.
 - **.gitignore** – Här anges vilka filer och mappar som Git ska ignorera.
 - **README.md** – Här beskriver jag mitt projekt.
+- **TESTRESULTAT.md** – Här finns dokumentationen av mina genomförda testfall och testresultat.
 
 ## Kontroller av informationen
 
@@ -104,6 +117,8 @@ Jag har även kontrollerat att felaktiga mätningar inte ersätter den senaste g
 | Antal testfall | 23 |
 | Godkända testfall | 23 |
 | Underkända testfall | 0 |
+
+Mer information om mina genomförda testfall och resultat finns i [TESTRESULTAT.md](TESTRESULTAT.md).
 
 ## Lagring
 
